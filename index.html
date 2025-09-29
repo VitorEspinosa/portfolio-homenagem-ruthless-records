@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.webp" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho com Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <img src="https://i.pinimg.com/736x/a2/1f/a9/a21fa904b7170765ad4c66c491ea47f5.jpg" alt="logo ruthless" class="logo"></img>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#projects">Álbuns</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>The World’s Most Dangerous Band</h1>
+            <p>A maior banda de Rap dos Estados Unidos</p>
+            <a href="#projects" class="btn">Ver Álbuns</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nós</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://hiphopgoldenage.com/wp-content/uploads/2015/07/nwa-1024x881.jpg" alt="Foto dos Artistas">
+                </div>
+                <div class="about-text">
+                    <h3>Olá, Somos o grupo N.W.A</h3>
+                    <p>Somos um grupo de hip-hop e rap formado em Compton, Califórnia, no final dos anos 1980, conhecidos por criar músicas que desafiam normas sociais e políticas, conectando pessoas ao redor do mundo por meio de ritmos intensos e letras contundentes.</p>
+                    <p>Nossa especialidade está na criação de faixas que misturam narrativas da vida urbana com produção musical inovadora, resultando em um som que não apenas impacta culturalmente, mas também deixa uma marca duradoura na história da música.</p>
+                    <p>Formados por Eazy-E, Dr. Dre, Ice Cube, MC Ren e DJ Yella, nosso trabalho foi reconhecido como pioneiro do gangsta rap e influenciou gerações de artistas, com álbuns icônicos como Straight Outta Compton e Niggaz4Life.</p>
+                    <p>Acreditamos que a música é uma forma de expressão poderosa, capaz de contar histórias reais, provocar reflexões e criar conexões profundas entre artistas e ouvintes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Álbuns</h2>
+            </div>
+            <div class="gallery">
+<a href="https://youtube.com/playlist?list=PLnif9Rfb5AdmjKArhI9bL1AmM1lD-1JPe&si=ayx_8qwmM4EWtdGo" target="_blank" class="gallery-item">
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/84/StraightOuttaComptonN.W.A..jpg" alt="Straight Outta Compton" class="gallery-img">
+    <div class="gallery-overlay">
+        <h3>Straight Outta Compton</h3>
+        <p>Álbum de estreia que revolucionou o rap, trazendo letras fortes sobre a vida em Compton e críticas sociais contundentes.</p>
+    </div>
+</a>
+
+<!-- Projeto 2 -->
+<a href="https://youtube.com/playlist?list=PLepygZt3yHQm-AkS4F5es0_RbcQqH34A6&si=RZMPkp8SYRRPcAw9" target="_blank" class="gallery-item">
+    <img src="https://m.media-amazon.com/images/I/81FdqE-FijL.jpg" alt="Niggaz4life" class="gallery-img">
+    <div class="gallery-overlay">
+        <h3>Niggaz4life</h3>
+        <p>Segundo álbum que consolidou o gangsta rap do grupo, com produção sofisticada e narrativas urbanas intensas.</p>
+    </div>
+</a>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p><i class="fas fa-envelope"></i> ruthlessRec@gmail.com.com</p>
+                    <p><i class="fas fa-phone"></i> +1 925-822-3612</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Compton(california), Estados Unidos</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ruthlessplace/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@ruthlessrecords4728?si=08Rash5JX8Pj3T-X"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nome</label>
+                            <input type="text" id="name" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" placeholder="Como posso ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Ruthless Records - Todos os direitos reservados</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i> Voltar ao topo
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
